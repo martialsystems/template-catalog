@@ -22,7 +22,7 @@ site:
   intro: >-
     These are ready-made websites for small businesses. Open a demo to try one,
     then change one file to make it yours.
-  group_order: [Home Services, Auto & Local Services, Medical & Wellness, Food & Creative]
+  group_order: [Home Services, Local Services, Professional Services, Medical & Wellness, Food & Creative]
   credit: Martial Web Studios
   credit_url: https://martialwebstudios.com/
   url: https://martialsystems.github.io/template-catalog/
@@ -79,10 +79,28 @@ templates:
     repo: https://github.com/martialsystems/cleaning-demo
   - id: auto-repair
     name: Auto repair
-    group: Auto & Local Services
+    group: Local Services
     blurb: Brakes, oil changes, diagnostics and tires, with a car trouble guide page.
     demo: https://martialsystems.github.io/auto-repair-demo/
     repo: https://github.com/martialsystems/auto-repair-demo
+  - id: salon
+    name: Hair salon and barbershop
+    group: Local Services
+    blurb: Cuts, color and barbering, with a services page and a booking request form.
+    demo: https://martialsystems.github.io/salon-demo/
+    repo: https://github.com/martialsystems/salon-demo
+  - id: law-firm
+    name: Law office
+    group: Professional Services
+    blurb: A small-town general practice, with a clear not-legal-advice notice on every page.
+    demo: https://martialsystems.github.io/law-firm-demo/
+    repo: https://github.com/martialsystems/law-firm-demo
+  - id: accounting
+    name: Accountant and tax preparer
+    group: Professional Services
+    blurb: Tax preparation, bookkeeping and a what-to-bring checklist page.
+    demo: https://martialsystems.github.io/accounting-demo/
+    repo: https://github.com/martialsystems/accounting-demo
   - id: family-medicine
     name: Family medicine
     group: Medical & Wellness
@@ -101,6 +119,12 @@ templates:
     blurb: Appointment requests and a first-visit page, written in careful, plain language.
     demo: https://martialsystems.github.io/chiropractor-demo/
     repo: https://github.com/martialsystems/chiropractor-demo
+  - id: veterinarian
+    name: Veterinarian
+    group: Medical & Wellness
+    blurb: Wellness visits, vaccines and a same-day urgent care page for pets.
+    demo: https://martialsystems.github.io/veterinarian-demo/
+    repo: https://github.com/martialsystems/veterinarian-demo
   - id: bakery
     name: Bakery
     group: Food & Creative
