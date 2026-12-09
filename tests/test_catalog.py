@@ -33,10 +33,10 @@ class Data(unittest.TestCase):
         body = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#"))
         self.assertNotRegex(body, r"[$€£]\s?\d|\b\d+\s?(usd|dollars)\b|per (month|year|hour)")
 
-    def test_the_dental_demo_is_not_listed(self):
-        text = yaml.dump(DATA["templates"]).lower()
-        self.assertNotIn("dental", text)
-        self.assertNotIn("dentist", text)
+    def test_the_dental_demo_is_listed_under_medical_and_wellness(self):
+        dental = [t for t in DATA["templates"] if t["id"] == "dental"]
+        self.assertEqual(len(dental), 1)
+        self.assertEqual(dental[0]["group"], "Medical & Wellness")
 
     def test_groups_follow_the_order_in_the_data_file(self):
         names = [g for g, _ in build.grouped(DATA)]

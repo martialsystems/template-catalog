@@ -125,6 +125,12 @@ templates:
     blurb: Wellness visits, vaccines and a same-day urgent care page for pets.
     demo: https://martialsystems.github.io/veterinarian-demo/
     repo: https://github.com/martialsystems/veterinarian-demo
+  - id: dental
+    name: Dentist
+    group: Medical & Wellness
+    blurb: Cleanings, fillings, kids' visits and same-day emergencies for a family dental practice.
+    demo: https://martialsystems.github.io/dentist-demo/
+    repo: https://github.com/martialsystems/dentist-demo
   - id: bakery
     name: Bakery
     group: Food & Creative
