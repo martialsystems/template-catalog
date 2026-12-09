@@ -1,0 +1,106 @@
+# =====================================================================================
+#  TEMPLATES.YML  -  the one file that lists every template on the catalog page.
+# =====================================================================================
+#  To add a template:
+#   1. Add one "- id: ..." entry to the list at the bottom (copy an existing one).
+#   2. Run  python tools/make_thumbs.py  to save its thumbnail into thumbs/<id>.jpg
+#      (or drop your own 800 x 500 picture there with that name).
+#   3. Push to main. The page rebuilds and publishes itself in about a minute.
+#
+#  Fields
+#    id      short lowercase name; also the thumbnail file name (thumbs/<id>.jpg)
+#    name    what shows on the card, usually the trade or business type
+#    group   small label above the name (cards with the same label sit under one heading)
+#    blurb   one sentence about who the template is for
+#    demo    address of the live demo site
+#    repo    address of the source repository
+#  There are no prices on this page by design. Leave them out of every field.
+# =====================================================================================
+
+site:
+  title: Website templates for local businesses
+  tagline: Pick a look, change one file, publish.
+  intro: >-
+    Each template below is a complete small-business website: home page, service pages,
+    quote or booking form, FAQ, chat helper and privacy page. Open a live demo to
+    try it, or open the repository to see how it is built. Every business shown is
+    fictional, and every photo is generated for the demo.
+  group_order: [Home services, Health and care, Food and creative]
+  credit: Martial Web Studios
+  credit_url: https://martialwebstudios.com/
+  url: https://martialsystems.github.io/template-catalog/
+  demo_note: Fictional businesses and made-up details, for demonstration only.
+
+templates:
+  - id: roofing
+    name: Roofing
+    group: Home services
+    blurb: Roof repair, replacement and storm damage, with a storm-damage page and a free inspection request.
+    demo: https://martialsystems.github.io/roofing-company-demo/
+    repo: https://github.com/martialsystems/roofing-company-demo
+  - id: tree-service
+    name: Tree service
+    group: Home services
+    blurb: Removal, pruning and stump work, with an after-storm checklist page.
+    demo: https://martialsystems.github.io/tree-service-demo/
+    repo: https://github.com/martialsystems/tree-service-demo
+  - id: handyman
+    name: Handyman and home repair
+    group: Home services
+    blurb: Small repairs and installs, with a "got a list?" page that explains how a visit works.
+    demo: https://martialsystems.github.io/handyman-demo/
+    repo: https://github.com/martialsystems/handyman-demo
+  - id: plumbing
+    name: Plumbing
+    group: Home services
+    blurb: Drains, water heaters and leaks, with a 24-hour emergency page and shutoff guide.
+    demo: https://martialsystems.github.io/plumbing-demo/
+    repo: https://github.com/martialsystems/plumbing-demo
+  - id: hvac
+    name: Heating and cooling
+    group: Home services
+    blurb: Furnace and air conditioning service, with a no-heat checklist and safety page.
+    demo: https://martialsystems.github.io/hvac-demo/
+    repo: https://github.com/martialsystems/hvac-demo
+  - id: electrician
+    name: Electrician
+    group: Home services
+    blurb: Panels, lighting, outlets and EV chargers, with an electrical emergency and safety page.
+    demo: https://martialsystems.github.io/electrician-demo/
+    repo: https://github.com/martialsystems/electrician-demo
+  - id: landscaping
+    name: Landscaping and lawn care
+    group: Home services
+    blurb: Lawns, beds, patios and irrigation, with a season-by-season care plan page.
+    demo: https://martialsystems.github.io/landscaping-demo/
+    repo: https://github.com/martialsystems/landscaping-demo
+  - id: family-medicine
+    name: Family medicine
+    group: Health and care
+    blurb: Primary-care practice site with appointment requests and a patient portal page.
+    demo: https://martialsystems.github.io/private-practice-demo/
+    repo: https://github.com/martialsystems/private-practice-demo
+  - id: eye-care
+    name: Eye care
+    group: Health and care
+    blurb: Optometry practice site covering exams, urgent eye care, glasses and contact lenses.
+    demo: https://martialsystems.github.io/optometrist-demo/
+    repo: https://github.com/martialsystems/optometrist-demo
+  - id: bakery
+    name: Bakery
+    group: Food and creative
+    blurb: A fast, photo-led front page for a neighborhood bakery, with an order-ahead page.
+    demo: https://martialsystems.github.io/bakery-site-redesign/
+    repo: https://github.com/martialsystems/bakery-site-redesign
+  - id: photography
+    name: Wedding photography
+    group: Food and creative
+    blurb: Portfolio, packages and booking pages for a wedding photographer.
+    demo: https://martialsystems.github.io/wedding-photographer-demo/
+    repo: https://github.com/martialsystems/wedding-photographer-demo
+  - id: artist
+    name: Artist and shop
+    group: Food and creative
+    blurb: Shop, commissions and shows for an independent artist.
+    demo: https://martialsystems.github.io/wexmoth-artist-demo/
+    repo: https://github.com/martialsystems/wexmoth-artist-demo
